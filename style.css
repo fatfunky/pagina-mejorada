@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: crimson;
+    margin: 0;
+
+}
+#encabezado-principal{
+    font-family: "Roboto Slab", serif;
+    background-color: cadetblue;
+    color: antiquewhite;
+    padding: 20px;
+    text-align: center;
+}
+.seccion{
+    background: gray;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px black;
+}
+.tarjeta{
+    background-color: blanchedalmond;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+#formulario-contacto input{
+    width: 100;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+.btn-principal{
+    background-color: darkkhaki;
+    color: azure;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+#btnHeader li:hover{
+    background: slateblue;
+}
+/*Banner de imagenes*/
+.banner{
+    width: 100%;
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+}
+.banner-backround{
+    position: 0;
+    top: 0%;
+    width: 100%;
+    height: 100%;
+    background: url('/segundo.jpg') no-repeat center;
+    background-size: fill;
+    z-index: 2;
+}
+.banner-overlay{
+    position: absolute;
+    top: 0%;
+    left: 25%;
+    width: 100%;
+    height: 100%;
+    background: url('/tercera.jpg') no-repeat;
+    z-index: 3;
+}
+#pie-pagina{
+    background: #333;
+    color: burlywood;
+    text-align:center;
+    padding: 15px;
+    margin-top: 35px;
+
+}
